@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" role="img" aria-label="ShopNest logo option C">
+  <title>ShopNest - Option C: monoline stacked lockup, bag handle over nest arcs</title>
+  <g transform="translate(165.6 18) scale(1.62)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 63 94 A 57 50 0 0 1 177 94" stroke="#2B3A8F" stroke-width="10"/>
+    <path d="M 63 92 L 63 106" stroke="#2B3A8F" stroke-width="10"/>
+    <path d="M 177 92 L 177 106" stroke="#2B3A8F" stroke-width="10"/>
+    <path d="M 30 129 L 36 134 Q 120 206 204 134 L 210 129" stroke="#2B3A8F" stroke-width="10"/>
+    <path d="M 50 121 L 56 126 Q 120 190 184 126 L 190 121" stroke="#7C5CBF" stroke-width="10"/>
+    <path d="M 70 114 L 76 119 Q 120 175 164 119 L 170 114" stroke="#1B8FC7" stroke-width="10"/>
+    <circle cx="120" cy="107" r="8.5" fill="#FF6B4A" stroke="none"/>
+  </g>
+  <text x="366" y="430" text-anchor="middle" font-family="'Poppins','Montserrat','Segoe UI',Arial,sans-serif" font-weight="600" font-size="62" letter-spacing="13" fill="#1B2560">SHOPNEST</text>
+  <path d="M 290 464 L 430 464" stroke="#FF6B4A" stroke-width="5" stroke-linecap="round"/>
+</svg>
